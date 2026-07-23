@@ -1,0 +1,29 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g fill="currentColor">
+    <!-- Left Leg of A -->
+    <polygon points="14,86 36,14 48,14 26,86" />
+    
+    <!-- Right Leg of A -->
+    <polygon points="36,14 48,14 66,86 54,86" />
+    
+    <!-- Diagonal Bar -->
+    <polygon points="34.1,61.7 37.9,58.3 69.9,22.3 66.1,25.7" />
+    
+    <!-- Diagonal Large Circular End Nodes -->
+    <circle cx="36" cy="60" r="7.5" />
+    <circle cx="68" cy="24" r="7.5" />
+
+    <!-- D Arc -->
+    <path d="M 62 30 C 78 24, 91 38, 91 53 C 91 68, 78 82, 64 76 C 72 71, 78 63, 78 53 C 78 43, 72 35, 62 30 Z" />
+    
+    <!-- Corner Node Dots -->
+    <circle cx="14" cy="86" r="3" />
+    <circle cx="26" cy="86" r="3" />
+    <circle cx="36" cy="14" r="3" />
+    <circle cx="48" cy="14" r="3" />
+    <circle cx="54" cy="86" r="3" />
+    <circle cx="66" cy="86" r="3" />
+    <circle cx="62" cy="30" r="3" />
+    <circle cx="64" cy="76" r="3" />
+  </g>
+</svg>

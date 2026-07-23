@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arka Digital - New Zealand & Sri Lanka digital agency building websites, mobile apps, SEO, automation and growth systems.">
+  <title>Arka Digital | Digital Marketing Agency & Bespoke Web Development</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Custom Inertia Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Ambient Light & Grid Overlay -->
+  <div class="bg-ambient-light"></div>
+  <div class="bg-grid-pattern"></div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo">
+        <div class="logo-badge">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g fill="currentColor">
+              <polygon points="14,86 36,14 48,14 26,86"></polygon>
+              <polygon points="36,14 48,14 66,86 54,86"></polygon>
+              <polygon points="34.1,61.7 37.9,58.3 69.9,22.3 66.1,25.7"></polygon>
+              <circle cx="36" cy="60" r="7.5"></circle>
+              <circle cx="68" cy="24" r="7.5"></circle>
+              <path d="M 62 30 C 78 24, 91 38, 91 53 C 91 68, 78 82, 64 76 C 72 71, 78 63, 78 53 C 78 43, 72 35, 62 30 Z"></path>
+              <circle cx="14" cy="86" r="3"></circle>
+              <circle cx="26" cy="86" r="3"></circle>
+              <circle cx="36" cy="14" r="3"></circle>
+              <circle cx="48" cy="14" r="3"></circle>
+              <circle cx="54" cy="86" r="3"></circle>
+              <circle cx="66" cy="86" r="3"></circle>
+              <circle cx="62" cy="30" r="3"></circle>
+              <circle cx="64" cy="76" r="3"></circle>
+            </g>
+          </svg>
+        </div>
+        <span>ARKA DIGITAL</span>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="cases.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="contact.html" class="btn-primary">
+          <span>Book a call</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <button class="menu-trigger" aria-label="Toggle navigation menu">
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay Menu Drawer -->
+  <div class="menu-overlay">
+    <div class="menu-overlay-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="cases.html">Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- SECTION 1: Hero Banner -->
+    <section class="home-hero-section">
+      <div class="home-hero-flag-bg"></div>
+
+      <div class="container" style="position: relative; z-index: 2;">
+        <div class="hero-pill-badge">
+          <span class="dot-lime"></span>
+          <span>SRI LANKAN DIGITAL AGENCY</span>
+        </div>
+
+        <h1 class="home-hero-title heading-letter-animation">
+          Empowering<br>your <span class="lime-text">digital future</span>
+        </h1>
+
+        <p class="home-hero-subtitle">
+          Arka Digital helps businesses grow through websites, mobile apps, marketing, SEO, automation, and innovative technology solutions.
+        </p>
+
+        <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+          <a href="contact.html" class="btn-primary" style="padding: 0.8rem 1.8rem;">
+            <span>Book consultation</span>
+            <span>↗</span>
+          </a>
+          <a href="services.html" class="btn-secondary" style="padding: 0.8rem 1.8rem;">
+            <span>View services</span>
+          </a>
+        </div>
+
+        <div class="scroll-explore-indicator">
+          <span>SCROLL TO EXPLORE</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="19 12 12 19 5 12"></polyline>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Scroll-pinned "Let's build" Entrance & Real Sliced Exit -->
+    <section class="kinetic-typo-section" id="build-hero">
+      <div class="kinetic-sticky-panel">
+        <div class="impact-circle" aria-hidden="true"></div>
+
+        <!-- Master Title (Visible during Entrance & Hold) -->
+        <h2 class="kinetic-heading" aria-label="Let's build">
+          <span class="kinetic-word kinetic-word-left">Let's</span>
+          <span class="kinetic-word kinetic-word-right">build</span>
+        </h2>
+
+        <!-- Sliced Exit Overlay (9 horizontal clipped slices) -->
+        <div class="shatter-overlay" aria-hidden="true">
+          <div class="shatter-slice slice-1"><div class="slice-inner"><span class="kinetic-word-left">Let's</span><span class="kinetic-word-right">build</span></div></div>
+          <div class="shatter-slice slice-2"><div class="slice-inner"><span class="kinetic-word-left">Let's</span><span class="kinetic-word-right">build</span></div></div>
+          <div class="shatter-slice slice-3"><div class="slice-inner"><span class="kinetic-word-left">Let's</span><span class="kinetic-word-right">build</span></div></div>
+          <div class="shatter-slice slice-4"><div class="slice-inner"><span class="kinetic-word-left">Let's</span><span class="kinetic-word-right">build</span></div></div>
+          <div class="shatter-slice slice-5"><div class="slice-inner"><span class="kinetic-word-left">Let's</span><span class="kinetic-word-right">build</span></div></div>
+          <div class="shatter-slice slice-6"><div class="slice-inner"><span class="kinetic-word-left">Let's</span><span class="kinetic-word-right">build</span></div></div>
+          <div class="shatter-slice slice-7"><div class="slice-inner"><span class="kinetic-word-left">Let's</span><span class="kinetic-word-right">build</span></div></div>
+          <div class="shatter-slice slice-8"><div class="slice-inner"><span class="kinetic-word-left">Let's</span><span class="kinetic-word-right">build</span></div></div>
+          <div class="shatter-slice slice-9"><div class="slice-inner"><span class="kinetic-word-left">Let's</span><span class="kinetic-word-right">build</span></div></div>
+        </div>
+
+        <div class="kinetic-subcaption">WHERE AMBITION MEETS EXECUTION</div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Intro Stats & Full-Stack Accordion List -->
+    <section class="agency-intro-section">
+      <div class="container">
+        
+        <div class="agency-intro-grid">
+          <div>
+            <div class="eyebrow" style="margin-bottom: 0.8rem;">( WHAT WE DO )</div>
+            <h2 class="agency-intro-heading">
+              We build the websites, apps, and growth systems behind ambitious Sri Lanaka brands.
+            </h2>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+            <div class="agency-stats-row">
+              <div class="stat-box">
+                <div class="stat-val">10+</div>
+                <div class="stat-lbl">Projects delivered</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-val">95+</div>
+                <div class="stat-lbl">Avg. PageSpeed score</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-val">4.9/5</div>
+                <div class="stat-lbl">Client satisfaction</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full-Stack Digital Growth Section Title -->
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: 4rem;">
+          <div>
+            <div class="eyebrow">( SERVICES )</div>
+            <h2 style="font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 800; color: var(--paper);">
+              Full-stack<br>digital growth
+            </h2>
+          </div>
+          <a href="services.html" class="btn-secondary" style="border-radius: 9999px;">
+            <span>All services</span>
+          </a>
+        </div>
+
+        <!-- Vertical Accordion List -->
+        <div class="services-list-accordion">
+          
+          <a href="services.html#website-development" class="service-accordion-row">
+            <div class="service-row-left">
+              <span class="service-row-num">01</span>
+              <span class="service-row-title">Website Development</span>
+            </div>
+            <div class="service-row-desc">Fast, responsive, SEO-friendly custom websites engineered to turn visitors into loyal clients.</div>
+          </a>
+
+          <a href="services.html#ecommerce-websites" class="service-accordion-row">
+            <div class="service-row-left">
+              <span class="service-row-num">02</span>
+              <span class="service-row-title">E-Commerce Websites</span>
+            </div>
+            <div class="service-row-desc">High-converting online stores built with seamless payment integrations, fast checkout, and scalable product management.</div>
+          </a>
+
+          <a href="services.html#landing-pages" class="service-accordion-row">
+            <div class="service-row-left">
+              <span class="service-row-num">03</span>
+              <span class="service-row-title">Landing Pages</span>
+            </div>
+            <div class="service-row-desc">High-impact, conversion-focused landing pages designed to capture qualified leads and maximize your ad campaign ROI.</div>
+          </a>
+
+          <a href="services.html#mobile-app-development" class="service-accordion-row">
+            <div class="service-row-left">
+              <span class="service-row-num">04</span>
+              <span class="service-row-title">Mobile App Development</span>
+            </div>
+            <div class="service-row-desc">FlutterFlow and React Native iOS/Android apps built to scale effortlessly with your business.</div>
+          </a>
+          
+
+          <a href="services.html#seo-services" class="service-accordion-row">
+            <div class="service-row-left">
+              <span class="service-row-num">05</span>
+              <span class="service-row-title">SEO Services</span>
+            </div>
+            <div class="service-row-desc">Improve search rankings, increase organic search visibility, and capture qualified high-intent leads.</div>
+          </a>
+
+          <a href="services.html#digital-marketing" class="service-accordion-row">
+            <div class="service-row-left">
+              <span class="service-row-num">06</span>
+              <span class="service-row-title">Digital Marketing</span>
+            </div>
+            <div class="service-row-desc">Data-driven growth campaigns across Google, Facebook, Instagram, LinkedIn, and YouTube.</div>
+          </a>
+
+
+          <a href="services.html#branding-strategy" class="service-accordion-row">
+            <div class="service-row-left">
+              <span class="service-row-num">07</span>
+              <span class="service-row-title">Branding & Strategy</span>
+            </div>
+            <div class="service-row-desc">Cohesive brand identity, positioning frameworks, digital strategy, and growth planning.</div>
+          </a>
+
+          <a href="services.html#ui-ux-design" class="service-accordion-row">
+            <div class="service-row-left">
+              <span class="service-row-num">08</span>
+              <span class="service-row-title">UI/UX Design</span>
+            </div>
+            <div class="service-row-desc">Modern user experiences, intuitive Figma component systems, and interface design.</div>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 4: Light Cream Block "How we drive growth" -->
+    <section class="light-approach-section">
+      <div class="container">
+        <div class="light-approach-grid">
+          
+          <div>
+            <div class="light-eyebrow">( THE APPROACH )</div>
+            <h2 class="light-title">How we drive growth</h2>
+            <p class="light-subtitle">
+              A proven process that turns marketing from a cost centre into your most reliable growth engine.
+            </p>
+            <a href="about.html" class="btn-dark-pill">
+              <span>About the team</span>
+              <span>➔</span>
+            </a>
+          </div>
+
+          <div class="approach-steps-list">
+            <div class="approach-step-item">
+              <span class="step-num-pill">01</span>
+              <div class="step-item-content">
+                <h3>Strategy first</h3>
+                <p>We start with your business goals, not a template. Every decision traces back to a number that matters.</p>
+              </div>
+            </div>
+
+            <div class="approach-step-item">
+              <span class="step-num-pill">02</span>
+              <div class="step-item-content">
+                <h3>Designed to convert</h3>
+                <p>Beautiful is table stakes. We engineer experiences that turn attention into action and visitors into customers.</p>
+              </div>
+            </div>
+
+            <div class="approach-step-item">
+              <span class="step-num-pill">03</span>
+              <div class="step-item-content">
+                <h3>Built to last</h3>
+                <p>Fast, accessible, maintainable code on modern frameworks — so your investment keeps performing for years.</p>
+              </div>
+            </div>
+
+            <div class="approach-step-item">
+              <span class="step-num-pill">04</span>
+              <div class="step-item-content">
+                <h3>Optimised forever</h3>
+                <p>Launch is the starting line. We test, measure, and refine so your results compound month over month.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Dark Block "Proof, not promises" Work Cards Grid -->
+    <section class="proof-work-section">
+      <div class="container">
+        
+        <div class="proof-header-flex">
+          <div>
+            <div class="eyebrow">( SELECTED WORK )</div>
+            <h2 style="font-size: clamp(2.4rem, 4.5vw, 3.8rem); font-weight: 800; color: var(--paper);">
+              Proof, not<br>promises
+            </h2>
+          </div>
+          <a href="cases.html" class="btn-secondary" style="border-radius: 9999px;">
+            <span>View all work</span>
+          </a>
+        </div>
+
+        <div class="proof-cards-grid">
+          
+          <a href="https://aurelia-perfumes.vercel.app/" target="_blank" rel="noopener" class="proof-card" style="text-decoration:none;">
+            <div class="proof-card-thumb">
+              <div class="proof-thumb-bg" style="background-image: url('assets/case-aurelia.jpg'); background-size: cover; background-position: center; border:none;">
+                <span class="tag-badge" style="align-self:flex-start; font-size:0.7rem; background:rgba(10,11,10,0.75); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,0.15);">E-Commerce / Fragrances</span>
+              </div>
+            </div>
+            <div class="proof-card-body">
+              <div style="display:flex; align-items:center; justify-content:space-between;">
+                <h3 class="proof-card-title">Aurelia Parfums</h3>
+                <div class="proof-action-circle">↗</div>
+              </div>
+              <div class="service-tags-wrapper" style="margin-bottom:0;">
+                <span class="tag-badge">Website Development</span>
+                <span class="tag-badge">E-Commerce</span>
+                <span class="tag-badge">UI/UX Design</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="https://hype-bam-official.vercel.app/" target="_blank" rel="noopener" class="proof-card" style="text-decoration:none;">
+            <div class="proof-card-thumb">
+              <div class="proof-thumb-bg" style="background-image: url('assets/case-hypebam.jpg'); background-size: cover; background-position: center; border:none;">
+                <span class="tag-badge" style="align-self:flex-start; font-size:0.7rem; background:rgba(10,11,10,0.75); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,0.15);">Energy Drink / Brand Site</span>
+              </div>
+            </div>
+            <div class="proof-card-body">
+              <div style="display:flex; align-items:center; justify-content:space-between;">
+                <h3 class="proof-card-title">HYPE BAM!</h3>
+                <div class="proof-action-circle">↗</div>
+              </div>
+              <div class="service-tags-wrapper" style="margin-bottom:0;">
+                <span class="tag-badge">Website Development</span>
+                <span class="tag-badge">UI/UX Design</span>
+                <span class="tag-badge">Branding</span>
+              </div>
+            </div>
+          </a>
+
+          <div class="proof-card">
+            <div class="proof-card-thumb">
+              <div class="proof-thumb-bg" style="background: linear-gradient(135deg, #141c2e, #0a0e18);">
+                <span class="tag-badge" style="align-self:flex-start; font-size:0.7rem;">Financial Services</span>
+                <div style="color:var(--paper); font-family:var(--font-heading); font-size:1.4rem; font-weight:800;">Point8 Wealth</div>
+              </div>
+            </div>
+            <div class="proof-card-body">
+              <div style="display:flex; align-items:center;">
+                <h3 class="proof-card-title">Point8 Wealth</h3>
+                <div class="proof-action-circle">↗</div>
+              </div>
+              <div class="service-tags-wrapper" style="margin-bottom:0;">
+                <span class="tag-badge">UI/UX Design</span>
+                <span class="tag-badge">Website Development</span>
+                <span class="tag-badge">SEO Services</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proof-card">
+            <div class="proof-card-thumb">
+              <div class="proof-thumb-bg" style="background: linear-gradient(135deg, #2e2414, #1a140a);">
+                <span class="tag-badge" style="align-self:flex-start; font-size:0.7rem;">Accounting</span>
+                <div style="color:var(--lime); font-family:var(--font-heading); font-size:1.4rem; font-weight:800;">KiwiAccountant</div>
+              </div>
+            </div>
+            <div class="proof-card-body">
+              <div style="display:flex; align-items:center;">
+                <h3 class="proof-card-title">KiwiAccountant</h3>
+                <div class="proof-action-circle">↗</div>
+              </div>
+              <div class="service-tags-wrapper" style="margin-bottom:0;">
+                <span class="tag-badge">Website Development</span>
+                <span class="tag-badge">SEO Services</span>
+                <span class="tag-badge">Branding</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proof-card">
+            <div class="proof-card-thumb">
+              <div class="proof-thumb-bg" style="background: linear-gradient(135deg, #2a142e, #180a1a);">
+                <span class="tag-badge" style="align-self:flex-start; font-size:0.7rem;">Immigration Services</span>
+                <div style="color:var(--paper); font-family:var(--font-heading); font-size:1.3rem; font-weight:800;">Kiwiana Immigration (India)</div>
+              </div>
+            </div>
+            <div class="proof-card-body">
+              <div style="display:flex; align-items:center;">
+                <h3 class="proof-card-title">Kiwiana (India)</h3>
+                <div class="proof-action-circle">↗</div>
+              </div>
+              <div class="service-tags-wrapper" style="margin-bottom:0;">
+                <span class="tag-badge">Website Development</span>
+                <span class="tag-badge">Paid Advertising</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proof-card">
+            <div class="proof-card-thumb">
+              <div class="proof-thumb-bg" style="background: linear-gradient(135deg, #142e2a, #0a1a18);">
+                <span class="tag-badge" style="align-self:flex-start; font-size:0.7rem;">Financial Services</span>
+                <div style="color:var(--lime); font-family:var(--font-heading); font-size:1.4rem; font-weight:800;">InstaSure Finance</div>
+              </div>
+            </div>
+            <div class="proof-card-body">
+              <div style="display:flex; align-items:center;">
+                <h3 class="proof-card-title">InstaSure Finance</h3>
+                <div class="proof-action-circle">↗</div>
+              </div>
+              <div class="service-tags-wrapper" style="margin-bottom:0;">
+                <span class="tag-badge">Paid Advertising</span>
+                <span class="tag-badge">Lead Generation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="proof-card">
+            <div class="proof-card-thumb">
+              <div class="proof-thumb-bg" style="background: linear-gradient(135deg, #1e142e, #100a1a);">
+                <span class="tag-badge" style="align-self:flex-start; font-size:0.7rem;">Financial Services</span>
+                <div style="color:var(--paper); font-family:var(--font-heading); font-size:1.4rem; font-weight:800;">Borro Finance</div>
+              </div>
+            </div>
+            <div class="proof-card-body">
+              <div style="display:flex; align-items:center;">
+                <h3 class="proof-card-title">Borro Finance</h3>
+                <div class="proof-action-circle">↗</div>
+              </div>
+              <div class="service-tags-wrapper" style="margin-bottom:0;">
+                <span class="tag-badge">Digital Marketing</span>
+                <span class="tag-badge">Paid Ads</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Quote Block -->
+    <section class="quote-section">
+      <div class="container">
+        <div class="eyebrow">( WHAT CLIENTS SAY )</div>
+        <blockquote class="quote-statement">
+          "Arka Digital didn't just give us a website — they built the engine that runs our business."
+        </blockquote>
+        <div class="quote-author">Pawandeep Singh</div>
+        <div class="quote-role">Director, Kiwiana Immigration</div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: Full Bleed Electric Lime Banner -->
+    <section class="full-lime-cta-section">
+      <div class="container lime-cta-container">
+        <div class="lime-eyebrow">START THE CONVERSATION</div>
+        <h2 class="lime-title">
+          Let's build your<br>digital future.
+        </h2>
+        <p class="lime-subtitle">
+          Book a free, no-pressure consultation. We'll show you exactly where the biggest growth opportunities are.
+        </p>
+        <div class="lime-buttons-group">
+          <a href="contact.html" class="btn-black-pill">
+            <span>Book consultation</span>
+            <span>↗</span>
+          </a>
+          <a href="services.html" class="btn-lime-outline">
+            <span>View services</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+
+  <!-- Page Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div class="logo">
+            <div class="logo-badge">
+              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g fill="currentColor">
+                  <polygon points="14,86 36,14 48,14 26,86"></polygon>
+                  <polygon points="36,14 48,14 66,86 54,86"></polygon>
+                  <polygon points="34.1,61.7 37.9,58.3 69.9,22.3 66.1,25.7"></polygon>
+                  <circle cx="36" cy="60" r="7.5"></circle>
+                  <circle cx="68" cy="24" r="7.5"></circle>
+                  <path d="M 62 30 C 78 24, 91 38, 91 53 C 91 68, 78 82, 64 76 C 72 71, 78 63, 78 53 C 78 43, 72 35, 62 30 Z"></path>
+                  <circle cx="14" cy="86" r="3"></circle>
+                  <circle cx="26" cy="86" r="3"></circle>
+                  <circle cx="36" cy="14" r="3"></circle>
+                  <circle cx="48" cy="14" r="3"></circle>
+                  <circle cx="54" cy="86" r="3"></circle>
+                  <circle cx="66" cy="86" r="3"></circle>
+                  <circle cx="62" cy="30" r="3"></circle>
+                  <circle cx="64" cy="76" r="3"></circle>
+                </g>
+              </svg>
+            </div>
+            <span>ARKA DIGITAL</span>
+          </div>
+          <p class="footer-desc">Smarter digital marketing. Better results. A Sri Lanakan digital agency building websites, apps, and growth systems.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>PAGES</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="cases.html">Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>SERVICES</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#website-development">Website Development</a></li>
+            <li><a href="services.html#ecommerce-websites">E-Commerce Websites</a></li>
+            <li><a href="services.html#landing-pages">Landing Pages</a></li>
+            <li><a href="services.html#mobile-app-development">Mobile App Development</a></li>
+            <li><a href="services.html#seo-services">SEO Services</a></li>
+            <li><a href="services.html#digital-marketing">Digital Marketing</a></li>
+            <li><a href="services.html#branding-strategy">Branding & Strategy</a></li>
+            <li><a href="services.html#ui-ux-design">UI/UX Design</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>GET IN TOUCH</h4>
+          <p class="footer-desc" style="margin-top:0;">
+            ✉️ hello@arkadigital.lk<br>
+            📞 +94 70 272 4794<br>
+            📍 Colombo, Sri Lanka
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © 2026 Arka Digital. All rights reserved.
+        </div>
+        <div class="footer-copyright" style="color:var(--fog-dark);">
+          Smarter digital marketing — better results.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
