@@ -2435,69 +2435,9 @@ footer {
   height: 390px;
 }
 
-.case-image-box::before {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.03) 35%, rgba(0, 0, 0, 0.82) 100%);
-  content: "";
-}
-
+.case-image-box::before,
 .case-image-box::after {
-  position: absolute;
-  right: 1.2rem;
-  bottom: 1rem;
-  left: 1.2rem;
-  z-index: 2;
-  color: var(--paper);
-  content: "Kiwiana Artisan";
-  font-family: var(--font-heading);
-  font-size: clamp(1.4rem, 2.8vw, 2.7rem);
-  font-weight: 800;
-  line-height: 0.95;
-  letter-spacing: -0.04em;
-}
-
-.case-card:nth-child(1) .case-image-box,
-.case-card:nth-child(5) .case-image-box {
-  background: url("../assets/case-landing.png") center / cover;
-}
-
-.case-card:nth-child(2) .case-image-box {
-  background: url("../assets/case-ecommerce.png") center / cover;
-}
-
-.case-card:nth-child(3) .case-image-box,
-.case-card:nth-child(6) .case-image-box {
-  background: url("../assets/case-3d.png") center / cover;
-}
-
-.case-card:nth-child(4) .case-image-box {
-  background: url("../assets/hero-workspace.png") center / cover;
-}
-
-.case-card:nth-child(1) .case-image-box::after {
-  content: "Kiwiana Immigration";
-}
-
-.case-card:nth-child(2) .case-image-box::after {
-  content: "Point8 Wealth";
-}
-
-.case-card:nth-child(3) .case-image-box::after {
-  content: "Kiwi Accountant";
-}
-
-.case-card:nth-child(4) .case-image-box::after {
-  content: "Kiwi Immigration";
-}
-
-.case-card:nth-child(5) .case-image-box::after {
-  content: "InstaSure Finance";
-}
-
-.case-card:nth-child(6) .case-image-box::after {
-  content: "HealthCure NZ";
+  display: none !important;
 }
 
 .case-image-box>div {
