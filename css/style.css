@@ -2634,26 +2634,26 @@ footer {
 }
 
 /* -------------------------------------------------------------
- * Floating Sticky Social Bar Component (Horizontal Left Corner Pill)
+ * Floating Sticky Social Bar Component (Compact Horizontal Left Dock)
  * ------------------------------------------------------------- */
 .floating-social-bar {
   position: fixed;
-  left: 32px;
-  bottom: 28px;
+  left: 20px;
+  bottom: 22px;
   top: auto;
   transform: none;
   z-index: 990;
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 12px;
-  padding: 8px 16px 8px 14px;
-  background: rgba(14, 16, 14, 0.82);
+  gap: 8px;
+  padding: 5px 8px 5px 10px;
+  background: rgba(14, 16, 14, 0.85);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 999px;
-  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(216, 250, 85, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(216, 250, 85, 0.08);
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
   animation: floatBarFadeInLeft 1s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both;
   pointer-events: auto;
@@ -2673,16 +2673,16 @@ footer {
 .floating-social-bar:hover {
   border-color: rgba(216, 250, 85, 0.4);
   transform: translateY(-3px);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65), 0 0 24px rgba(216, 250, 85, 0.15);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.65), 0 0 20px rgba(216, 250, 85, 0.15);
 }
 
 .social-bar-label {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.1em;
   color: var(--paper-muted);
@@ -2690,6 +2690,11 @@ footer {
   transform: none;
   text-transform: uppercase;
   user-select: none;
+}
+
+/* Keep text hidden by default to prevent overlapping page text */
+.social-bar-label span:not(.social-pulse-dot) {
+  display: none;
 }
 
 .social-pulse-dot {
@@ -2713,16 +2718,14 @@ footer {
 }
 
 .social-bar-divider {
-  width: 1px;
-  height: 18px;
-  background: rgba(255, 255, 255, 0.15);
+  display: none;
 }
 
 .social-bar-links {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
 }
 
 .social-bar-link {
