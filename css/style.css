@@ -2634,19 +2634,20 @@ footer {
 }
 
 /* -------------------------------------------------------------
- * Floating Sticky Social Bar Component (Vertical Left Dock on Desktop)
+ * Floating Sticky Social Bar Component (Horizontal Left Corner Pill)
  * ------------------------------------------------------------- */
 .floating-social-bar {
   position: fixed;
-  left: 24px;
-  top: 50%;
-  transform: translateY(-50%);
+  left: 32px;
+  bottom: 28px;
+  top: auto;
+  transform: none;
   z-index: 990;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   gap: 12px;
-  padding: 16px 10px 14px 10px;
+  padding: 8px 16px 8px 14px;
   background: rgba(14, 16, 14, 0.82);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -2655,37 +2656,38 @@ footer {
   box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(216, 250, 85, 0.08);
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
   animation: floatBarFadeInLeft 1s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both;
+  pointer-events: auto;
 }
 
 @keyframes floatBarFadeInLeft {
   from {
     opacity: 0;
-    transform: translateY(-50%) translateX(-20px);
+    transform: translateY(20px);
   }
   to {
     opacity: 1;
-    transform: translateY(-50%) translateX(0);
+    transform: translateY(0);
   }
 }
 
 .floating-social-bar:hover {
   border-color: rgba(216, 250, 85, 0.4);
-  transform: translateY(-50%) translateX(3px);
+  transform: translateY(-3px);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65), 0 0 24px rgba(216, 250, 85, 0.15);
 }
 
 .social-bar-label {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   color: var(--paper-muted);
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
+  writing-mode: horizontal-tb;
+  transform: none;
   text-transform: uppercase;
   user-select: none;
 }
@@ -2711,14 +2713,14 @@ footer {
 }
 
 .social-bar-divider {
-  width: 16px;
-  height: 1px;
+  width: 1px;
+  height: 18px;
   background: rgba(255, 255, 255, 0.15);
 }
 
 .social-bar-links {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   gap: 8px;
 }
@@ -2746,7 +2748,7 @@ footer {
   background: var(--lime);
   color: var(--bg-ink);
   border-color: var(--lime);
-  transform: scale(1.1);
+  transform: translateY(-3px) scale(1.08);
   box-shadow: 0 6px 18px rgba(216, 250, 85, 0.35);
 }
 
@@ -2755,13 +2757,14 @@ footer {
   transform: rotate(-6deg);
 }
 
-/* Tooltip on hover (Pops to the right on Desktop) */
+/* Tooltip on top on hover */
 .social-bar-link::before {
   content: attr(data-tooltip);
   position: absolute;
-  left: calc(100% + 12px);
-  top: 50%;
-  transform: translateY(-50%) translateX(-4px);
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  top: auto;
   opacity: 0;
   pointer-events: none;
   background: #000;
@@ -2781,21 +2784,22 @@ footer {
 .social-bar-link::after {
   content: '';
   position: absolute;
-  left: calc(100% + 4px);
-  top: 50%;
-  transform: translateY(-50%) translateX(-4px);
+  bottom: calc(100% + 4px);
+  left: 50%;
+  top: auto;
+  transform: translateX(-50%) translateY(4px);
   opacity: 0;
   pointer-events: none;
-  border-width: 5px 5px 5px 0;
+  border-width: 5px 5px 0 5px;
   border-style: solid;
-  border-color: transparent rgba(216, 250, 85, 0.3) transparent transparent;
+  border-color: rgba(216, 250, 85, 0.3) transparent transparent transparent;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .social-bar-link:hover::before,
 .social-bar-link:hover::after {
   opacity: 1;
-  transform: translateY(-50%) translateX(0);
+  transform: translateX(-50%) translateY(0);
 }
 
 /* Footer Social Icons Row */
@@ -2828,50 +2832,22 @@ footer {
   box-shadow: 0 4px 14px rgba(216, 250, 85, 0.3);
 }
 
-/* Responsive Mobile Layout (Horizontal Bottom Dock) */
+/* Mobile Responsive */
 @media (max-width: 768px) {
   .floating-social-bar {
-    top: auto;
     left: 50%;
     transform: translateX(-50%);
     bottom: 18px;
-    flex-direction: row;
     padding: 6px 14px 6px 12px;
     background: rgba(10, 11, 10, 0.92);
-  }
-
-  @keyframes floatBarFadeInLeft {
-    from {
-      opacity: 0;
-      transform: translateX(-50%) translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
   }
 
   .floating-social-bar:hover {
     transform: translateX(-50%) translateY(-2px);
   }
 
-  .social-bar-label {
-    flex-direction: row;
-    writing-mode: horizontal-tb;
-    transform: none;
-  }
-
   .social-bar-label span:not(.social-pulse-dot) {
     display: none;
-  }
-
-  .social-bar-divider {
-    width: 1px;
-    height: 16px;
-  }
-
-  .social-bar-links {
-    flex-direction: row;
   }
 
   .social-bar-link::before,
