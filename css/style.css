@@ -2634,20 +2634,20 @@ footer {
 }
 
 /* -------------------------------------------------------------
- * Floating Sticky Social Bar Component (Compact Horizontal Left Dock)
+ * Floating Sticky Social Bar Component (Compact Vertical Left Dock)
  * ------------------------------------------------------------- */
 .floating-social-bar {
   position: fixed;
   left: 20px;
-  bottom: 22px;
-  top: auto;
-  transform: none;
+  top: 50%;
+  transform: translateY(-50%);
+  bottom: auto;
   z-index: 990;
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   align-items: center;
-  gap: 8px;
-  padding: 5px 8px 5px 10px;
+  gap: 10px;
+  padding: 12px 8px;
   background: rgba(14, 16, 14, 0.85);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -2662,37 +2662,28 @@ footer {
 @keyframes floatBarFadeInLeft {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(-50%) translateX(-20px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateY(-50%) translateX(0);
   }
 }
 
 .floating-social-bar:hover {
   border-color: rgba(216, 250, 85, 0.4);
-  transform: translateY(-3px);
+  transform: translateY(-50%) translateX(3px);
   box-shadow: 0 14px 35px rgba(0, 0, 0, 0.65), 0 0 20px rgba(216, 250, 85, 0.15);
 }
 
 .social-bar-label {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   align-items: center;
-  gap: 6px;
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  color: var(--paper-muted);
-  writing-mode: horizontal-tb;
-  transform: none;
-  text-transform: uppercase;
-  user-select: none;
+  justify-content: center;
 }
 
-/* Keep text hidden by default to prevent overlapping page text */
+/* Hide text label completely */
 .social-bar-label span:not(.social-pulse-dot) {
   display: none;
 }
@@ -2723,9 +2714,9 @@ footer {
 
 .social-bar-links {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 .social-bar-link {
@@ -2751,7 +2742,7 @@ footer {
   background: var(--lime);
   color: var(--bg-ink);
   border-color: var(--lime);
-  transform: translateY(-3px) scale(1.08);
+  transform: scale(1.1);
   box-shadow: 0 6px 18px rgba(216, 250, 85, 0.35);
 }
 
@@ -2760,14 +2751,14 @@ footer {
   transform: rotate(-6deg);
 }
 
-/* Tooltip on top on hover */
+/* Tooltip on hover (Pops to the right on Desktop) */
 .social-bar-link::before {
   content: attr(data-tooltip);
   position: absolute;
-  bottom: calc(100% + 10px);
-  left: 50%;
-  transform: translateX(-50%) translateY(4px);
-  top: auto;
+  left: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%) translateX(-4px);
+  bottom: auto;
   opacity: 0;
   pointer-events: none;
   background: #000;
@@ -2787,22 +2778,22 @@ footer {
 .social-bar-link::after {
   content: '';
   position: absolute;
-  bottom: calc(100% + 4px);
-  left: 50%;
-  top: auto;
-  transform: translateX(-50%) translateY(4px);
+  left: calc(100% + 4px);
+  top: 50%;
+  bottom: auto;
+  transform: translateY(-50%) translateX(-4px);
   opacity: 0;
   pointer-events: none;
-  border-width: 5px 5px 0 5px;
+  border-width: 5px 5px 5px 0;
   border-style: solid;
-  border-color: rgba(216, 250, 85, 0.3) transparent transparent transparent;
+  border-color: transparent rgba(216, 250, 85, 0.3) transparent transparent;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .social-bar-link:hover::before,
 .social-bar-link:hover::after {
   opacity: 1;
-  transform: translateX(-50%) translateY(0);
+  transform: translateY(-50%) translateX(0);
 }
 
 /* Footer Social Icons Row */
@@ -2835,22 +2826,35 @@ footer {
   box-shadow: 0 4px 14px rgba(216, 250, 85, 0.3);
 }
 
-/* Mobile Responsive */
+/* Responsive Mobile Layout (Horizontal Bottom Dock) */
 @media (max-width: 768px) {
   .floating-social-bar {
+    top: auto;
     left: 50%;
     transform: translateX(-50%);
     bottom: 18px;
-    padding: 6px 14px 6px 12px;
+    flex-direction: row;
+    padding: 6px 12px;
     background: rgba(10, 11, 10, 0.92);
+  }
+
+  @keyframes floatBarFadeInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-50%) translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
   }
 
   .floating-social-bar:hover {
     transform: translateX(-50%) translateY(-2px);
   }
 
-  .social-bar-label span:not(.social-pulse-dot) {
-    display: none;
+  .social-bar-links {
+    flex-direction: row;
   }
 
   .social-bar-link::before,
