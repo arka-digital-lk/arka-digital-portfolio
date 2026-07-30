@@ -2634,18 +2634,19 @@ footer {
 }
 
 /* -------------------------------------------------------------
- * Floating Sticky Social Bar Component
+ * Floating Sticky Social Bar Component (Horizontal Centered Dock)
  * ------------------------------------------------------------- */
 .floating-social-bar {
   position: fixed;
-  left: 28px;
+  left: 50%;
+  transform: translateX(-50%);
   bottom: 28px;
   z-index: 990;
   display: flex;
   align-items: center;
   gap: 12px;
   padding: 8px 16px 8px 14px;
-  background: rgba(14, 16, 14, 0.78);
+  background: rgba(14, 16, 14, 0.82);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -2658,16 +2659,17 @@ footer {
 @keyframes floatBarFadeIn {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateX(-50%) translateY(20px);
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateX(-50%) translateY(0);
   }
 }
 
 .floating-social-bar:hover {
   border-color: rgba(216, 250, 85, 0.4);
+  transform: translateX(-50%) translateY(-3px);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65), 0 0 24px rgba(216, 250, 85, 0.15);
 }
 
